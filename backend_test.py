@@ -4,7 +4,7 @@ import json
 from datetime import datetime
 
 class LocalStoreFinderAPITester:
-    def __init__(self, base_url="https://eager-ladybug-8.e1-us-east.gis.emergentmethods.ai"):
+    def __init__(self, base_url="http://localhost:8001"):
         self.base_url = base_url
         self.tests_run = 0
         self.tests_passed = 0
